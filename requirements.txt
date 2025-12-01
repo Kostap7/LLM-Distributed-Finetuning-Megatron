@@ -1,0 +1,5 @@
+modal
+datasets>=2.19.0
+transformers>=4.45.0
+tqdm
+nltk
